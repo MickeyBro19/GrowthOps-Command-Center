@@ -1,10 +1,10 @@
 import { useSelector } from "react-redux";
-import type {RootState} from "../../app/store";
 import { HealthBadge } from "../../components/HealthBadge";
 import { formatDistanceToNow } from "date-fns";
+import {selectFilteredDomains} from "./domainSelectors.ts";
 
 export function DomainsTable() {
-    const domains = useSelector((s: RootState) => s.domains.items);
+    const domains = useSelector(selectFilteredDomains);
 
     return (
         <div className="overflow-x-auto">

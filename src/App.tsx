@@ -1,4 +1,5 @@
 import {DomainsTable} from "./features/domains/DomainsTable.tsx";
+import {DomainsFilters} from "./features/domains/DomainFilters.tsx";
 
 export default function App() {
     return (
@@ -22,6 +23,8 @@ export default function App() {
                     <h2 className="mb-4 text-base font-semibold">
                         Domain Health Overview
                     </h2>
+
+                    <DomainsFilters/>
                     <DomainsTable />
                 </div>
             </main>
